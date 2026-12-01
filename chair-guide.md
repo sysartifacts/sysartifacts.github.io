@@ -15,20 +15,18 @@ _This guide was compiled by Solal Pirelli based on experience co-chairing the [E
 
 # As early as possible
 
-
 ## Contact the previous AE chairs
 
 If you are chair for a venue that has had an AE already, send an email to the previous chairs to ask for any informal feedback from the previous iteration.
 If you are doing the first AE for a venue, you can still contact the chairs of a previous AE in a similar area.
 
-
 ## Contact the PC chairs
 
 Ask for the expected number of accepted papers, which will determine how many evaluations need to be performed and thus the size of the AE committee.
+Count on 4 assigned reviews per artifact, so that even for the few papers with 2 missing reviews, you still have 2 to take a decision.
 
 This is also a great opportunity to suggest AE-related changes to the call for papers if you have any,
 which can be as simple as "remind authors to prepare their artifact and ask for permission if they need to share hardware well in advance".
-
 
 ## Contact the general chairs
 
@@ -39,25 +37,23 @@ and (3) how to get a submission system up and running for the AE.
 Typically you will give awards for best artifacts, possibly best reviewers, and potentially some form of "honorable mentions" for both categories.
 You may need to form an explicit committee to decide on awards.
 
-
 ## Contact the publication chairs
 
-Ask what information they need from the AE process and in what format, such as DOIs for artifacts, lists of badges,
-whether paper authors need to put the badges in their camera-ready PDFs themselves, and so on.
-Artifacts are typically handled differently from papers by publishers, thus the publication chairs themselves may not know and will have to ask, which takes time.
+Ask what information they need from the AE process and in what format, typically a mapping from papers to badges.
 
+If paper authors are expected to add the badges to their camera-ready versions themselves, ask for clear instructions to forward to authors.
+
+Artifacts are typically handled differently from papers by publishers, thus the publication chairs themselves may not know and will have to ask, which takes time.
 
 ## Create a timeline
 
-Create a timeline of activities and how they related to the general paper deadlines (e.g., acceptance notification, camera-ready).
+Create a timeline of activities and how they relate to the general paper deadlines (e.g., acceptance notification, camera-ready).
 Below is a template timeline:
 
-- Submission: 2 weeks after paper acceptance
-- Bidding: 3 days after submission
-- Early "kick the tires" phase: 2 weeks after bidding
-- Reviews due: 1 week before decisions are due
-- Decisions: 1 week before the hard deadline of the venue for artifact decisions
-
+- Submission: 10 days after paper acceptance
+- Early "kick the tires" phase: 1 week after submission
+- Reviews due: 3 days before decisions are due
+- Decisions: 3 days before the hard deadline of the venue for artifact decisions
 
 ## Create an evaluator self-nomination form
 
@@ -74,90 +70,10 @@ but keep in mind that you need a large number of evaluators to spread the load, 
 The form must include the expected timeline, the evaluation workload, and general expectations from the evaluators.
 This makes sure that they understand the commitment they make.
 
-Aim for 4 evaluators per artifact, using the estimation for the number of artifacts you made earlier.
-4 is a good number because even if one evaluator cannot do it in time, you will have 3 reviews to make a decision, and thus there will be a majority opinion rather than a possible tie.
-
 For venues that already did artifact evaluation, use past data to estimate the fraction of papers that will submit artifacts;
 for venues that are doing artifact valuation for the first time, heavily overestimate and consider that at least 50% of papers will submit an artifact.
 
 Each evaluator should receive at most 2 papers requiring a full evaluation. Past experience has shown that any higher number typically leads to low quality reviews or overworked evaluators.
-
-
-## Set up a website
-
-Use an existing website if possible, such as [sysartifacts.github.io](https://sysartifacts.github.io/) for systems. Look at previous AEs in the same field, as you can likely copy/paste most of the pages.
-You will need
-(1) an introduction, i.e., what is AE and why should people care;
-(2) a list of badges you will award and at least a rough description for each;
-(3) a call for artifacts with specific deadlines;
-(4) submission instructions including a contact email for questions;
-(5) a list of committee members, which at this point is the list of chairs;
-and (6) a call for artifact evaluators, including the registration form link and specific internal AE deadlines.
-
-The public deadlines will likely include
-(1) artifact submission,
-(2) an early "kick the tires" evaluation phase during which evaluators double-check they have everything necessary to evaluate,
-and (3) author notification.
-
-The internal deadlines will likely include
-(1) artifact bidding,
-(2) the same early evaluation,
-(3) reviewing,
-and (4) badge decisions through discussion between evaluators.
-
-
-## Publicize your call for evaluators
-
-Send it to Slack workspaces such as "[CS Research & Practice](https://twitter.com/vj_chidambaram/status/1223076894431531008)",
-lists of previous evaluators if you can get them from past chairs, Twitter, and any other place that has a lot of PhD students and early-career academics.
-
-Monitor form submissions counts over time and ensure that you have enough to fill the committee with qualified members. Send reminders if needed.
-
-See the email template for past evaluators.
-
-_If you have the time, you could do the "guide for evaluators" task below now, to give a clearer picture of what AE is like to applicants._
-
-
-## Set up instant messaging for the committee
-
-The easiest option is a private Slack channel on the venue's workspace if it has one, or on an existing workspace.
-You may also want another channel only for the chairs. IM is particularly useful for evaluators to talk about general issues,
-or ask for help in a way that reaches everyone rather than comments on the submission system that most people will not see.
-
-
-## Set up academic cloud/testbed projects
-
-Two academic clouds are in common use for artifact evaluation: CloudLab and Chameleon Cloud.
-Both are free to use.
-
-For CloudLab, apply to a start a project [here](https://cloudlab.us/signup.php),
-see the tips regarding AEC use [here](https://docs.cloudlab.us/repeatable-research.html#%28part._aec%29),
-and contact [Robert Ricci](https://ricci.io/) if you have questions.
-
-For Chameleon, follow the steps [here](https://www.chameleoncloud.org/blog/2021/11/22/using-chameleon-for-artifact-evaluation/),
-and contact [Kate Keahey](https://www.mcs.anl.gov/~keahey/) if you have questions.
-
-Evaluators can be invited to join the project once they have created an account in the system.
-
-Additionally, the [Fabric](https://portal.fabric-testbed.net/) programmable network infrastructure can be
-used for artifacts with networking needs, and connects to a variety of research infrastructures including
-HPC centers. See Fabric's [reproducibility documentation](https://learn.fabric-testbed.net/knowledge-base/reproducibility/)
-and [sign up](https://portal.fabric-testbed.net/signup/1) for a free account. 
-
-## Define the additional information needed from authors
-
-Past AEs have successfully used an "artifact appendix" model, in which authors submit a short document describing their artifact
-when submitting the artifact itself, which is then used as an appendix in the camera-ready version of the paper.
-
-Depending on what the PC chairs think, some information could also be required to be in the paper's main body.
-
-Regardless of what model you use, camera-ready versions of papers that have an artifact should include
-at least a link to an immutable version of the artifact, typically a DOI but possibly a Git commit.
-
-Readers of the papers should then be able to easily obtain, either from the paper body, its appendix,
-or the artifact documentation, instructions on how to use the artifact, how it relates to the paper,
-which major claims are supported by the artifact, and so on depending on the badges obtained and their criteria.
-
 
 ## Set up a submission system
 
@@ -182,64 +98,81 @@ if their artifact is not publicly available, or a private code repository with c
 (3) authors can view reviews as soon as they are posted,
 and (4) under "Review", all "Can... see..." are set to "Yes"
 
+## Set up a website
+
+Use an existing website if possible, such as [sysartifacts.github.io](https://sysartifacts.github.io/) for systems. Look at previous AEs in the same field, as you can likely copy/paste most of the pages.
+You will need
+(1) an introduction, i.e., what is AE and why should people care;
+(2) a list of badges you will award and at least a rough description for each;
+(3) a call for artifacts with specific deadlines;
+(4) a link to the submission system;
+(5) a list of committee members, which at this point is the list of chairs;
+and (6) a call for artifact evaluators, including the registration form link and specific internal AE deadlines.
+
+The deadlines will likely include
+(1) artifact submission,
+(2) an early "kick the tires" evaluation phase during which evaluators double-check they have everything necessary to evaluate,
+and (3) author notification.
+
+## Publicize your call for evaluators
+
+Send it to Slack workspaces such as "CS Research & Practice",
+lists of previous evaluators if you can get them from past chairs, social media, and any other place that has a lot of PhD students and early-career academics.
+
+Monitor form submissions counts over time and ensure that you have enough to fill the committee with qualified members. Send reminders if needed.
+
+See the email template for past evaluators.
+
+_If you have the time, you could do the "guide for evaluators" task below now, to give a clearer picture of what AE is like to applicants._
+
+## Set up academic cloud/testbed projects
+
+Two academic clouds are in common use for artifact evaluation: CloudLab and Chameleon Cloud.
+Both are free to use, though the latter requires a PI in the US.
+
+For CloudLab, apply to a start a project [here](https://cloudlab.us/signup.php),
+see the tips regarding AEC use [here](https://docs.cloudlab.us/repeatable-research.html#%28part._aec%29),
+and contact [Robert Ricci](https://ricci.io/) if you have questions.
+
+For Chameleon, follow the steps [here](https://www.chameleoncloud.org/blog/2021/11/22/using-chameleon-for-artifact-evaluation/),
+and contact [Kate Keahey](https://www.mcs.anl.gov/~keahey/) if you have questions.
+
+Evaluators can be invited to join the project once they have created an account in the system.
+
+Additionally, the [Fabric](https://portal.fabric-testbed.net/) programmable network infrastructure can be
+used for artifacts with networking needs, and connects to a variety of research infrastructures including
+HPC centers. See Fabric's [reproducibility documentation](https://learn.fabric-testbed.net/knowledge-base/reproducibility/)
+and [sign up](https://portal.fabric-testbed.net/signup/1) for a free account. 
+
 
 # At most a week before artifact submission
-
 
 ## Pick evaluators
 
 See the self-nomination task above for advice on numbers.
 
-If you do have to select evaluators because too many people self-nominated, keep in mind that artifact evaluation partly serves to introduce new folks to the broad research community,
-and thus it is not a good idea to select only for experience or well-known affiliations.
-Keep in mind that some venues have requirements for committees, you may need to get approval that the selected AEC is appropriately diverse.
-See the email template.
+Generally prefer academic candidates over pure industry people who are often only there to do a minimal job in hopes of a letter of recognition they can use for visa applications.
 
+Since artifact evaluation partly serves to introduce new folks to the broad research community, thus it is not a good idea to select only for experience or well-known affiliations.
+
+Keep in mind that some venues have requirements for committees, you may need to get approval that the selected AEC is appropriately diverse.
+
+See the email template.
 
 ## Notify evaluator candidates who were not chosen
 
 See the email template.
 
-
-## Write the checklist for badges
+## Pick a checklist for badges
 
 Each badge that evaluators can grant should have a clear checklist of goals, some of which may be optional.
 While the final decision is up to the evaluators and can be more nuanced than yes/no for each checklist item,
 a checklist provides a solid base for decisions and explanations. This checklist should be communicated as early as possible to authors as well.
 
-See [the EuroSys'22 one](https://sysartifacts.github.io/eurosys2022/badges#checklists) for an example, the first such checklist, which evaluators found very useful according to their feedback.
-
-
-## Write a guide for evaluators
-
-Start from an existing one.
-The guide should include at least the major points of [the EuroSys'22 one](https://sysartifacts.github.io/eurosys2022/guide):
-(1) the goal;
-(2) a reminder that the process is collaborative, and that evaluating the papers themselves is a non-goal;
-(3) a description of each internal deadline;
-(4) an explanation of how communication with authors works;
-(5) a description of what setups are recommended and allowed to evaluate artifacts;
-(6) a description of the reviewing process itself;
-(7) information about the academic clouds available and how to register for them;
-and (8) an example review following the checklist for badges.
-
-
-## Finalize the website
-
-You need pages or links for
-(1) the badges with their checklists;
-(2) a finalized call for artifacts, with emphasis on anything that is new compared to previous AEs for the same venue;
-(3) a finalized submission instructions page including the link to the submission system;
-(4) the guide for evaluators;
-(5) a finalized committee page including all evaluators with their affiliation;
- and optionally (6) some "tips" pages for authors with good practices and examples of good artifacts from previous AEs.
-
-Depending on what clouds you have available, you may want to explicitly restrict or forbid the use of commercial clouds and author-provided hardware,
-especially based on who pays for the commercial clouds.
+You can reuse [the EuroSys'27 one](https://sysartifacts.github.io/eurosys2027/badges#checklists).
 
 
 # Once papers have been accepted by the PC
-
 
 ## Remind authors to submit
 
@@ -248,18 +181,12 @@ You can also ask the PC chairs to do it in the paper acceptance email itself.
 See the email template.
 
 
-# Artifact submission deadline
-
-
-## Start the bidding process
-
-You will likely want evaluators to bid on artifacts, so that they can review artifacts based on technologies they are familiar with. See the email template.
-
+# At the artifact submission deadline
 
 ## Set up a review form
 
 You need
-(1) a "yes / no / not requested" choice for each badge;
+(1) choices for which badges to award;
 (2) a "yes / no" choice for nominating for the best artifact award if you have one;
 (3) a text field for comments to authors, encouraging evaluators to use the badge checklists directly and to add any remarks they deem necessary;
 and (4) a text field for comments to evaluators.
@@ -267,11 +194,18 @@ and (4) a text field for comments to evaluators.
 While you could ask for a lot more than this, the utility of additional details is questionable.
 There is little need to "strongly" or "weakly" grant a badge.
 
-
-## Assign papers to chairs
+## Split artifacts across chairs
 
 Divide the papers into as many piles as there are chairs, and assign each chair a pile, such as using HotCRP tags. This way, tasks about artifacts can be parallelized.
 
+## Assign artifact reviews
+
+Try to spread the load across evaluators. Double-check that no evaluator gets assigned only to "low workload" badges such as "artifacts available".
+
+## Notify evaluators
+
+Notify all evaluators that the early "kick the tires" phase has started and tell them what is expected of them at this stage.
+See the email template.
 
 ## Optional: Ask authors who did not submit
 
@@ -280,24 +214,7 @@ which doubles as a last-minute reminder them that it is still possible to regist
 See the email template.
 
 
-# Bidding deadline
-
-
-## Assign artifacts
-
-Try to spread the load across evaluators. Double-check that no evaluator gets assigned only to "low workload" badges such as "artifacts available".
-
-
-## Notify evaluators
-
-Notify all evaluators that the early "kick the tires" phase has started and tell them what is expected of them at this stage.
-See the email template.
-
-
 # During early evaluation
-
-
-## Check that evaluators are active
 
 Each chair checks their assigned artifacts for problems.
 This includes evaluators pointing out problems but not receiving author responses, and evaluators not having started their work.
@@ -305,47 +222,35 @@ This includes evaluators pointing out problems but not receiving author response
 
 # Early evaluation deadline
 
-
-## Notify evaluators
-
 Notify all evaluators that the early "kick the tires" phase has ended, and tell them what is expected of them at this stage.
 See the email template.
 
 
 # A few times during the reviewing period
 
-
-## Check that evaluation is going well
-
 Each chair checks their assigned artifacts for problems, such as unresponsive authors or reviewers, and reacts accordingly, such as a "ping" comment for specific people.
 
-
-# Reviewing deadline
-
-
-## Assign discussion leads
-
-Each chair assigns one discussion lead for each of their artifacts.
-The lead is in charge of getting everyone to agree on the final decisions.
-If you want a public summary of reviews, the lead will be in charge if that as well.
-Try to pick particularly active evaluators.
-Avoid assigning the same evaluator as discussion lead of more than one artifact.
-
-Once you have assigned leads, notify them.
-See the email template.
+If you see any reviews that are so poor as to not be reasonable, notify the corresponding evaluators and apologize to the authors.
+This can happen with the occasional evaluator who didn't realize they're supposed to evaluate the artifact and not the paper.
 
 This is also a good opportunity to make a shortlist for a "best reviewer award" if you have one.
 
 
-# Decision deadline
+# Reviewing deadline
 
+Take as many early decisions as possible.
+Any artifacts for which the outcome is obvious should get a decision as soon as possible.
+
+Remind both evaluators and authors that the process must be fully finished by the decision deadline.
+
+
+# Decision deadline
 
 ## Finalize evaluation decisions
 
 Assign each submission a decision and edit HotCRP settings to make them public.
 
 Besides having final decisions for each badge, what to do here heavily depends on what the publications chair asked from you.
-
 
 ## Send an evaluator feedback form
 
@@ -357,7 +262,6 @@ You can use this step to validate any specific improvements you made during the 
 Remember that the more questions you ask, the fewer people will complete the form,
 and the sooner you send the feedback form once evaluation decisions are made, the more people will complete the form.
 
-
 ## Publish the final AE committee list
 
 Edit the AE "committee" page to add evaluator names and affiliations.
@@ -366,7 +270,6 @@ Include only evaluators who finished their reviews, of course.
 
 # Notification deadline
 
-
 ## Send an author feedback form
 
 Just as you asked feedback from evaluators, you can ask feedback from authors:
@@ -374,20 +277,17 @@ was the call for artifacts clear? Did the process go smoothly? Were the final re
 
 The same remarks on number of questions and promptness apply.
 
-
 ## Finalize award decisions
 
 Be liberal in the number of awards, especially if you have "best reviewer" awards as they are a great way to integrate newcomers into the research community.
 
-
-## Communicate Decisions to Publicizer
+## Communicate decisions to the publisher
 
 Based on the initial communication with the publication chair or the publicizer, send the required information.
 The requested information can range from an Excel table with paper names and badges (keep in mind that some papers change names between submission of AE and camera-ready deadline)
 or metadata required to add to the ACM Digital Library.
 
-(Repository to build metadata for ACM DIgital Library at your own risk: [https://github.com/vahldiek/acmdl_artifact_metadata](https://github.com/vahldiek/acmdl_artifact_metadata))
-
+(Repository to build metadata for ACM Digital Library at your own risk: [https://github.com/vahldiek/acmdl_artifact_metadata](https://github.com/vahldiek/acmdl_artifact_metadata))
 
 ## Write a report
 
@@ -483,33 +383,6 @@ The VENUE artifact evaluation chairs (AE_CHAIRS_NAMES)
 ```
 
 
-## Asking evaluators to bid
-
-```
-Dear VENUE artifact evaluator,
-
-Artifacts have been registered for evaluation and now it is time for you to bid.
-Bidding means expressing your preferences about which artifacts you would be more positively inclined to review.
-You can check the full list of registered submissions, find some instructions and express your preferences at this link:
-
-BIDDING_LINK
-
-While bidding is optional, we highly encourage you to do it.
-Bidding is a great opportunity to maximize your chances of getting assigned to artifacts you are more interested in reviewing.
-For example, you may express preferences based on some research you are familiar with or you would like to learn more about.
-Likewise, bidding may prevent you from ending up reviewing some artifacts you may not feel comfortable with,
-because, for example, of extreme unfamiliarity with some hardware environment.
-
-When bidding, please try to express more positive preferences (e.g., assigning at least 5 positive scores),
-since this would give the automatic algorithm more choices to assign every reviewer artifacts they would like to review.
-
-The bidding deadline is DATE (TIMEZONE), so please be sure to express your preferences by that date.
-
-Best regards,
-
-AE_CHAIRS_NAMES
-```
-
 ## Asking authors who did not submit for feedback
 
 ```
@@ -594,69 +467,6 @@ Thank you once again for helping make science reproducible!
 Best regards,
 
 AE_CHAIRS_NAMES
-```
-
-
-## Notifying discussion leads, incl. asking for a summary
-
-```
-Dear NAME,
-
-Thank you again for your hard work.
-
-We have assigned discussion leads to each artifact.
-Discussion leads are tasked with getting all reviewers to agree on the final decision, via author discussion.
-
-To provide the highest possible transparency, we are asking you to report an evaluation result as part of the results page on our website.
-We will not only publish the awarded badges but also a report of the evaluation for each artifact receiving a reproducible badge.
-The aim of this report is to describe what was exactly done to reproduce the claims of the paper
-and to which extent the artifact evaluation was able to reproduce them.
-The report should focus on the final state of the artifact instead of the entire process;
-initial hiccups are not necessary to report if they were fixed. Therefore, the report should not include specific instructions to reproduce results.
-That said, reports should highlight great reproducibility as well as limitations of your evaluations,
-e.g., only being able to reproduce the results on a certain piece of hardware that does not allow the scaling of an experiment beyond 100 nodes.
-
-We ask discussion leads of each artifact evaluation to start such a report and work on it together with your fellow reviewers.
-If it helps, please feel free to create shared Google Docs to iterate the text, before making available the final text to us via a comment.
-
-We have prepared a suggested structure to help you prepare the report below.
-Please do not change the headlines (##). We cannot include figures at this stage. The text can include markdown for tables and lists.
-
-If possible, please finish the reports before DATE.
-
-Alternatively, please finish them as soon as possible. 
-
-Best regards,
-
-AE_CHAIRS_NAMES
-
-Suggested structure:
-
-## Artifact contents
-
-Summary of the contents of the artifact. What major components and capabilities does this artifact provide?
-No need to reference the artifact itself as its location will be added automatically; assume that the reader has access to the repository and readme files.
-
-## Environment(s) used for testing
-
-What setup(s) did the evaluators use? Their own hardware? Academic clouds? The authors' hardware?
-Also, any noteworthy remarks, e.g., if only some environments could reproduce all results.
-
-Include detailed hardware and software versions when possible.
-
-## How the artifact supports the paper
-
-Which claims does the artifact support?
-Which were the exact experiments run and the results reproduced during evaluation?
-Did the obtained results differ from the ones reported in the paper or were those generally the same?
-If not, did reviewers observe at least similar trends?
-Were all reviewers able to reproduce those results?
-If not, which were the related issues? Are there any other limitations to reproducing those results?
-
-## Additional notes (optional)
-
-Additional comments about the artifact and its usage that may help others;
-no need to write instructions that already exist in the artifact's documentation or appendix.
 ```
 
 
